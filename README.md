@@ -23,3 +23,21 @@
 
 ### Limitations
 This is a prototype and has not been compiled or tested on physical hardware in this environment. Check the Actions log for build errors. Do not use it to guide treatment or assess CPR quality; use trained personnel, standard protocols, and validated CPR feedback equipment.
+
+## Left-wrist training calibration (v2 experimental)
+1. Wear Galaxy Watch 6 snugly on the **left wrist** in the same position used during training.
+2. Open CPR Assist, select **CALIBRATE LEFT WRIST**. Keep your wrist still for 5 seconds.
+3. When prompted, perform 15 seconds of compressions on a **CPR manikin** with validated feedback, using normal technique.
+4. Check for **Left wrist calibrated (training only)**. If weak signal appears, retry with snug fit and normal technique.
+5. Press START for metronome and wrist-motion rate estimation. Calibration is session-only and does not establish depth accuracy.
+
+**Not implemented:** automatic CPR start or chest compression depth measurement. Motion threshold calibration is experimental, and the wrist-motion count may be inaccurate. Do not use on patients.
+
+## Automatic CPR-like motion start (v0.3, training only)
+1. Complete left-wrist calibration on a feedback-equipped CPR manikin.
+2. Tap **ARM AUTO START** while the app remains open.
+3. Start compressions on the manikin. Six wrist-motion peaks within a 4.5-second window, at an estimated 90–135/min, trigger the timer and metronome.
+4. Tap **DISARM AUTO START** to cancel monitoring; manual START remains available.
+5. Detection is NOT proof that CPR has started and may fail or falsely trigger. Never delay or change actual CPR based on this app. It does not measure compression depth.
+
+Auto-start operates only while the app is foregrounded. It disarms when the app goes to the background.
